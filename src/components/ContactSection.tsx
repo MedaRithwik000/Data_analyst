@@ -172,7 +172,7 @@ export default function ContactSection() {
             <p className="text-gray-400 text-center mb-6">Or connect with me on</p>
             <div className="flex justify-center gap-4">
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/meda-rithwik"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group p-4 bg-white/5 border border-gray-700 hover:border-[#1E90FF] hover:bg-[#1E90FF]/10 rounded-xl transition-all duration-300 transform hover:scale-110 hover:-translate-y-1"
@@ -180,7 +180,7 @@ export default function ContactSection() {
                 <Linkedin className="h-6 w-6 text-gray-400 group-hover:text-[#1E90FF] transition-colors" />
               </a>
               <a
-                href="https://github.com"
+                href="https://github.com/rithwikmeda"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group p-4 bg-white/5 border border-gray-700 hover:border-[#1E90FF] hover:bg-[#1E90FF]/10 rounded-xl transition-all duration-300 transform hover:scale-110 hover:-translate-y-1"
@@ -188,7 +188,7 @@ export default function ContactSection() {
                 <Github className="h-6 w-6 text-gray-400 group-hover:text-[#1E90FF] transition-colors" />
               </a>
               <a
-                href="mailto:contact@example.com"
+                href="mailto:medarithwik2003@gmail.com"
                 className="group p-4 bg-white/5 border border-gray-700 hover:border-[#1E90FF] hover:bg-[#1E90FF]/10 rounded-xl transition-all duration-300 transform hover:scale-110 hover:-translate-y-1"
               >
                 <Mail className="h-6 w-6 text-gray-400 group-hover:text-[#1E90FF] transition-colors" />

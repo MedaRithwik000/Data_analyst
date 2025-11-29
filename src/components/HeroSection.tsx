@@ -61,7 +61,7 @@ export default function HeroSection() {
         {/* Scroll Indicator */}
         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
           <div className="flex flex-col items-center gap-2">
-            <span className="text-gray-500 text-xs uppercase tracking-widest">Scroll</span>
+            <span className="text-gray-500 text-xs uppercase tracking-widest"></span>
             <ArrowDown className="h-6 w-6 text-electric-blue" />
           </div>
         </div>
